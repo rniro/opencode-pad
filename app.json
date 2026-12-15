@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "opencode pad",
+    "slug": "opencode-pad",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+    "scheme": "opencodepad",
+    "backgroundColor": "#0e0e0e",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rniro.opencodepad",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "同じネットワーク内の Mac で動く opencode サーバーに接続するために使用します。",
+        "NSCameraUsageDescription": "opencode のペアリング QR コードを読み取るためにカメラを使用します。",
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true,
+          "NSAllowsLocalNetworking": true
+        }
+      }
+    },
+    "android": {
+      "package": "com.rniro.opencodepad",
+      "permissions": [
+        "CAMERA",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "opencode のペアリング QR コードを読み取るためにカメラを使用します。"
+        }
+      ]
+    ],
+    "owner": "rniro",
+    "extra": {
+      "eas": {
+        "projectId": "7f81029b-7a36-4581-b77c-a708547320ed"
+      }
+    }
+  }
+}
